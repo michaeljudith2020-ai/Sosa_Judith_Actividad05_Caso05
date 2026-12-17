@@ -1,0 +1,19 @@
+:root{color:#24312a;background:#f1f4ed;font:16px system-ui,sans-serif}
+*{box-sizing:border-box} body{margin:0}
+header{background:#244638;color:white;padding:1.4rem 0}
+header p{color:#d4ead8;margin:0 0 .5rem}
+.contenedor{width:min(1080px,92%);margin:auto} main{padding:1.3rem 0 3rem}
+h1,h2,h3,p{margin-top:0} h1{margin-bottom:0;font-size:clamp(1.6rem,4vw,2.5rem)} h2{font-size:1.22rem} h3{font-size:1.03rem}
+section,nav,.error,.exito{background:white;border:1px solid #d6dfd4;border-radius:.75rem;padding:1.1rem;margin-bottom:1rem}
+nav,.campos{display:flex;flex-wrap:wrap;align-items:end;gap:.8rem} nav{align-items:center}
+nav span{margin-left:auto} a{color:#215a40;font-weight:650} li{margin:.45rem 0}
+label{display:inline-grid;gap:.35rem} .acceso form{display:grid;gap:.7rem;max-width:28rem}
+input,select,button{padding:.55rem;border-radius:.38rem;font:inherit}
+input,select{border:1px solid #9dae9d;background:white;color:inherit}
+input[type=number]{width:11rem} button{background:#265b42;color:white;border:0;cursor:pointer;font-weight:650}
+button:hover{background:#1c4532} .sub{margin-top:1.25rem}
+dl div{padding:.65rem;background:#edf4ed;border-radius:.4rem} dd{margin:.2rem 0 0}
+.exito{background:#e1f3df;color:#184725} .error{background:#fff0e9;color:#7c281c}
+.tabla{overflow:auto} table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:.5rem;border-bottom:1px solid #d6dfd4} th,tbody tr:last-child{background:#edf4ed}
+@media print{header,main>nav,main>section:not(.constancia),main>.exito,button{display:none}.constancia{border:0}}
